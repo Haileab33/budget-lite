@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/budget-lite/static/css/main.1bd25801.css",
+    "main.js": "/budget-lite/static/js/main.fadc88c0.js",
+    "index.html": "/budget-lite/index.html",
+    "main.1bd25801.css.map": "/budget-lite/static/css/main.1bd25801.css.map",
+    "main.fadc88c0.js.map": "/budget-lite/static/js/main.fadc88c0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1bd25801.css",
+    "static/js/main.fadc88c0.js"
+  ]
+}
